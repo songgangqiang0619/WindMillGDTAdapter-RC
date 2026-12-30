@@ -1,4 +1,4 @@
-# WindMillGDTAdapter-RC-spm
+# WindMillGDTAdapter-RC
 
 RC tag `5.12.3` · Product `GDTAdapter`.
 
