@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": true,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/0d2f64a0af34f9c135a81958c47cf4ae26eb926ff0d2126858f918b04c19521a/WindMillGDTAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/48519856b966320cca53a8a15998311e0c38d13cdeb158f63cd19d47d42e1394/WindMillGDTAdapter.xcframework.zip",
     "filename": "WindMillGDTAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "0636d39c17543698a80e0d1e10e766fe5e88e2cc5b32977717272916e43d8ccb",
+      "Package.swift": "089dfafd7dba9f3de1d78d9e51edab57efcfb6743a6478df366a2f2c85fbee6e",
       "Sources/GDTAdapterSupport/Support.swift": "4a839ceb8b82cb45ec52089c2029ec9ebee156a9808442b40fe8e2dea5bcb90c"
     },
     "product": "GDTAdapter",
-    "repo": "WindMillGDTAdapter-RC-spm",
-    "sha256": "0d2f64a0af34f9c135a81958c47cf4ae26eb926ff0d2126858f918b04c19521a",
-    "tag": "5.12.3",
-    "url": "https://github.com/songgangqiang0619/WindMillGDTAdapter-RC-spm.git"
+    "repo": "WindMillGDTAdapter-RC",
+    "sha256": "48519856b966320cca53a8a15998311e0c38d13cdeb158f63cd19d47d42e1394",
+    "tag": "5.12.4",
+    "url": "https://github.com/songgangqiang0619/WindMillGDTAdapter-RC.git"
   },
-  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "plan_sha256": "85f5fa325bb011bb304cc11df35a8e2c17b67c583874c8e98a0daeb0af601ab1",
   "sdk_version": "5.12.1",
-  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "source_commit": "03c1d2b9d6b4869e7c22c639b49d0db62e72f54f",
   "status": "rc"
 }
